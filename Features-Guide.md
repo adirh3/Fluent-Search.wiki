@@ -20,6 +20,8 @@ If you are one of these people, Fluent Search got you covered. The Screen Search
 
 [Search Screen](https://youtu.be/UF1-8OrLJYQ)
 
+![](https://www.fluentsearch.net/data/adirshamen/2020/8/screen_search.png)
+
 
 ## Search Tags
 
