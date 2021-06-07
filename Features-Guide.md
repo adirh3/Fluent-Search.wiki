@@ -33,6 +33,9 @@ Each result in Fluent Search may contain multiple tags that describe this result
 
 [Search Tags](https://youtu.be/PaHmkBTHwew)
 
+![](https://user-images.githubusercontent.com/76395594/121030057-f274e380-c7ca-11eb-8cbb-aa042b021c02.png)
+![](https://user-images.githubusercontent.com/76395594/121030170-0fa9b200-c7cb-11eb-984b-062ed516cb4f.png)
+
 
 ## Web Search
 Feel the need to instantly search the web without the hassle of opening the browser and creating a new tab?
@@ -60,3 +63,5 @@ Simplicity is very important aspect of Fluent Search.
 Trying to keep things simple while providing rich search results is an ongoing challenge for Fluent Search.
 
 [Navigate with FS](https://youtu.be/3GBrBLoa55I)
+
+![](https://user-images.githubusercontent.com/76395594/121029832-c0638180-c7ca-11eb-92fa-aa834b50a355.png)
