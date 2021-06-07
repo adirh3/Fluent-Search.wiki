@@ -1,5 +1,5 @@
 
-There are two versions of the apps
+There are two versions of the app
 
 **## Stable**
 
