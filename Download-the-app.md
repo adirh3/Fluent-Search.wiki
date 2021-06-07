@@ -1,5 +1,5 @@
 
-There are two versions of the app
+There are two versions of Fluent Search. 
 
 **## Stable**
 
