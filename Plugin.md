@@ -1,4 +1,4 @@
-# Install plugins from FS
+## Install plugins from FS
 1. Go to the FS tray icon and `right-click` on the icon
 
 ![](https://user-images.githubusercontent.com/76395594/121031196-f5bc9f00-c7cb-11eb-8731-796263e3b8e8.png)
@@ -17,16 +17,16 @@
 
 ***
 
-# Install plugins manually 
+## Install plugins manually 
 
-## Download
+### Download
 Download the specific plugin from the FS GitHub release page -
 https://github.com/adirh3/
 
 For example, for `clipboard` plugin - 
 https://github.com/adirh3/Clipboard.Fluent.Plugin/releases
 
-## Extract 
+### Extract 
 Extract the zip file to a directory, for example - `Clipboard1.1.0.5`.
 
 Copy that directory to -
