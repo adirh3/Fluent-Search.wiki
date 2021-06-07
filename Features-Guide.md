@@ -21,8 +21,6 @@ If you are one of these people, Fluent Search got you covered. The Screen Search
 
 [Search Screen](https://youtu.be/UF1-8OrLJYQ)
 
-![](https://www.fluentsearch.net/data/adirshamen/2020/8/screen_search.png)
-
 ![](https://user-images.githubusercontent.com/76395594/121026618-1e429a00-c7c8-11eb-8685-7b0cc941986b.png)
 
 ## Search Tags
