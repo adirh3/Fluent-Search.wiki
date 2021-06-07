@@ -42,8 +42,6 @@ Then you got it, using Fluent Search you can search in your favorite search engi
 [Search Web](https://youtu.be/_G0WTlzmFe8)
 
 ![](https://user-images.githubusercontent.com/76395594/121026938-61047200-c7c8-11eb-95f4-ba34034ba7b1.png)
-![](https://user-images.githubusercontent.com/76395594/121027098-842f2180-c7c8-11eb-862a-25c2e58ab9fa.png)
-![](https://user-images.githubusercontent.com/76395594/121027250-a2951d00-c7c8-11eb-9d4a-0c435203dbad.png)
 
 
 ## Customization
