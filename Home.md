@@ -1,3 +1,5 @@
+![](https://www.fluentsearch.net/Fluent-Search-Logo.webp)
+
 # Welcome to the Fluent-Search wiki!
 
 ![](https://store-images.s-microsoft.com/image/apps.19232.13665656928192171.c664cf37-f700-471a-8cb6-82f6caf742e5.4645341b-c2c8-4f04-a832-99fad8ad7555?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg)
