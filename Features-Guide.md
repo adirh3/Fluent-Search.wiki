@@ -10,6 +10,7 @@ In addition, Fluent Search can find in-app elements such as tabs, buttons and hy
 
 [search process](https://youtu.be/72x7rQczjMY)
 
+![](https://user-images.githubusercontent.com/76395594/121025303-d4a57f80-c7c6-11eb-99fc-9d71e0e13c17.png)
 
 
 ## Screen Search
