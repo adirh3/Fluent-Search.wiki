@@ -1,1 +1,7 @@
-Welcome to the Fluent-Search wiki!
+# Welcome to the Fluent-Search wiki!
+
+## Search ANYTHING!!
+
+![](https://store-images.s-microsoft.com/image/apps.19232.13665656928192171.c664cf37-f700-471a-8cb6-82f6caf742e5.4645341b-c2c8-4f04-a832-99fad8ad7555?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg)
+
+![](https://store-images.s-microsoft.com/image/apps.45397.13665656928192171.c664cf37-f700-471a-8cb6-82f6caf742e5.0cca365c-c064-409d-ab04-14da568b875b?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg)
