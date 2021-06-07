@@ -14,3 +14,5 @@ You can connect with us on-
 
 `Blog`- [Know more](https://www.fluentsearch.net/blog)
 
+`E-mail` - [mail the dev](support@fluentsearch.net) : support@fluentsearch.net
+
