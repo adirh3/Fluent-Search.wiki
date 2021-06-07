@@ -23,6 +23,7 @@ If you are one of these people, Fluent Search got you covered. The Screen Search
 
 ![](https://www.fluentsearch.net/data/adirshamen/2020/8/screen_search.png)
 
+![](https://user-images.githubusercontent.com/76395594/121026618-1e429a00-c7c8-11eb-8685-7b0cc941986b.png)
 
 ## Search Tags
 
@@ -42,6 +43,10 @@ Then you got it, using Fluent Search you can search in your favorite search engi
 
 [Search Web](https://youtu.be/_G0WTlzmFe8)
 
+![](https://user-images.githubusercontent.com/76395594/121026938-61047200-c7c8-11eb-95f4-ba34034ba7b1.png)
+![](https://user-images.githubusercontent.com/76395594/121027098-842f2180-c7c8-11eb-862a-25c2e58ab9fa.png)
+![](https://user-images.githubusercontent.com/76395594/121027250-a2951d00-c7c8-11eb-9d4a-0c435203dbad.png)
+
 
 ## Customization
 Fluent Search was built with modern design in mind, but most importantly with the ability to let you customize it.
@@ -50,6 +55,7 @@ fan of minimalistic style? You'd like to get as much information on your screen?
 
 [Customize FS](https://youtu.be/JNEhltKW_y4)
 
+![](https://user-images.githubusercontent.com/76395594/121027695-fdc70f80-c7c8-11eb-98cd-82ee39c6bd8e.png)
 
 ## Navigation
 
