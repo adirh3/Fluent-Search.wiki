@@ -12,5 +12,5 @@ You can connect with us on-
 
 `Youtube`- [Get the most out of FS](https://www.youtube.com/channel/UCWzWaquwBR2cK4A4dSJ1j3Q)
 
-`Blog`- [See the blog to know more](https://www.fluentsearch.net/blog)
+`Blog`- [Know more](https://www.fluentsearch.net/blog)
 
