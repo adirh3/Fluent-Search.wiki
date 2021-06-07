@@ -6,11 +6,11 @@ You can connect with us on-
 
 `GitHub`- You're already here 😉
 
-`Discord`- https://discord.gg/W2EuWvD6GD 
+`[Discord](https://discord.gg/W2EuWvD6GD )`
 
-`Twitter`- https://twitter.com/FluentSearch
+`[Twitter](https://twitter.com/FluentSearch)`
 
-`Youtube`- https://www.youtube.com/channel/UCWzWaquwBR2cK4A4dSJ1j3Q
+`[Youtube](https://www.youtube.com/channel/UCWzWaquwBR2cK4A4dSJ1j3Q)`
 
-`Blog`- https://www.fluentsearch.net/blog
+`[Blog](https://www.fluentsearch.net/blog)`
 
