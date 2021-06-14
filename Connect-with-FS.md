@@ -1,4 +1,4 @@
-<h1><img src="https://www.fluentsearch.net/Fluent-Search-Logo.webp" height="100" align="center" alt="logo">Fluent Search</h1>
+<h1><img src="https://www.fluentsearch.net/favicon.ico" height="40" align="center" alt="logo">Fluent Search</h1>
 
 Fluent Search is improving every single day and that's being possible with the constant feedback from the users. So, if you have an idea, or want to see a feature implemented on Fluent Search, or just have anything you want to improve - **Connect with Us**.
 
