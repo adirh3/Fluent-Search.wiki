@@ -1,4 +1,4 @@
-<h1><img align="center" src="https://www.fluentsearch.net/Fluent-Search-Logo.webp" alt="Logo" width="250"/> Welcome to the Fluent Search Wiki</h1>
+<h1><img align="center" src="https://www.fluentsearch.net/favicon.ico" alt="Logo" width="40"/> Welcome to the Fluent Search Wiki</h1>
 
 <div align="center">
 <img align="center" src="https://fluentsearch.net/data/adirshamen/2020/10/edge-tabs.png" alt="screenshot" width="700">
