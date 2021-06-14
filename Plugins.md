@@ -1,29 +1,29 @@
-## Install plugins from FS
-1. Go to the FS tray icon and `right-click` on the icon
+## Install Plugins from Fluent Search
+1. Go to the FS tray icon and `Right-Click` on the icon.
 
-![](https://user-images.githubusercontent.com/76395594/121031196-f5bc9f00-c7cb-11eb-8731-796263e3b8e8.png)
+![screenshot](https://user-images.githubusercontent.com/76395594/121031196-f5bc9f00-c7cb-11eb-8731-796263e3b8e8.png)
 
-2. Select plugins and `click`
+2. Select Plugins and `Click`.
 
-![](https://user-images.githubusercontent.com/76395594/121031420-2270b680-c7cc-11eb-9fc0-2eb41f1890e8.png)
+![screenshot](https://user-images.githubusercontent.com/76395594/121031420-2270b680-c7cc-11eb-9fc0-2eb41f1890e8.png)
 
-3. Plugins window will appear
+3. Plugins window will appear.
 
-4. Click on the `+` button to install a plugin
+4. Click on the `+` button to install a Plugin.
 
-![](https://user-images.githubusercontent.com/76395594/121031591-4f24ce00-c7cc-11eb-8dc0-3eb303a5496b.png)
+![screenshot](https://user-images.githubusercontent.com/76395594/121031591-4f24ce00-c7cc-11eb-8dc0-3eb303a5496b.png)
 
-5. Plugin installed successfully
+5. Plugin installed successfully.
 
 ***
 
-## Install plugins manually 
+## Install Plugins Manually 
 
 ### Download
 Download the specific plugin from the FS GitHub release page -
 https://github.com/adirh3/
 
-For example, for `clipboard` plugin - 
+**For example:** for `clipboard` plugin - 
 https://github.com/adirh3/Clipboard.Fluent.Plugin/releases
 
 ### Extract 
@@ -31,7 +31,7 @@ Extract the zip file to a directory, for example - `Clipboard1.1.0.5`.
 
 Copy that directory to -
 
-**Appx version**
+**APPX version**
 
 `C:\Users\{your_user_name}\AppData\Local\Packages\FluentSearch.SideLoad_4139t8dvwn2ka\LocalCache\Roaming\Blast\FluentSearchPlugins`
 
