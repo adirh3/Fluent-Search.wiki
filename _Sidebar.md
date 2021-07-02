@@ -1,4 +1,4 @@
-### Links:
+## Links
 - [**Home**](https://github.com/adirh3/Fluent-Search/wiki)
 - [**Download**](1.-Download)
   - [**Versions**](1.1-Versions)
