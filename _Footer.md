@@ -1,0 +1,1 @@
+<h1><img src="https://www.fluentsearch.net/favicon.ico" height="40" align="center" alt="logo">Fluent Search</h1>
