@@ -1,4 +1,12 @@
 ### Links:
-
-- [Plugins](3.-Plugins)
-  - [Number Converter](3.1-Number-Converter)
+- [**Home**](https://github.com/adirh3/Fluent-Search/wiki)
+- [**Download**](1.-Download)
+- [**Versions**](1.1-Versions)
+- [**Features Guide**](2.-Features-Guide)
+- [**List of Plugins**](3.-Plugins)
+  - [**Number Converter**](3.1-Number-Converter)
+- [**Plugins Developer Guide**](3.x-Plugins-Developer-Guide)
+- [**Settings**](4.-Settings)
+  - [**General**](4.1-General)
+  - [**Advanced**](4.2-Advanced)
+  - [**Search Applications**](4.3--Search-Applications)
