@@ -3,7 +3,7 @@
 - [**Download**](1.-Download)
   - [**Versions**](1.1-Versions)
 - [**Features Guide**](2.-Features-Guide)
-- [**List of Plugins**](3.-Plugins)
+- [**Plugins**](3.-Plugins)
   - [**Number Converter**](3.1-Number-Converter)
   - [**Translator**](3.2-Translator)
   - [**Clipboard**](3.3-Clipboard)
