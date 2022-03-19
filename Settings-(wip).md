@@ -4,7 +4,7 @@ The settings are divided into 3 categories, namely-
 
 * [General](https://github.com/adirh3/Fluent-Search/wiki/4.1-General)
 * [Advanced](https://github.com/adirh3/Fluent-Search/wiki/4.2-Advanced)
-* [Search Applications](https://github.com/adirh3/Fluent-Search/wiki/4.3--Search-Applications)
+* [Search Apps](https://github.com/adirh3/Fluent-Search/wiki/Search-apps)
 
 You'll see `Advanced` settings by toggling it on in here
 
