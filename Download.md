@@ -1,12 +1,12 @@
 There are **two** versions of Fluent Search available. 
 
-## <img align="center" src="https://www.fluentsearch.net/favicon.ico" alt="Logo" width="40"/> Stable
+## Stable
 
 Stable versions are the bug-free versions of the app and intended for smooth use of the software without the need to worry about crashes or any other obstructions. The Stable version is available on the [**official website**](https://www.fluentsearch.net/).
 
-## <img align="center" src="https://www.fluentsearch.net/favicon.ico" alt="Logo" width="40"/> Nightly 
+## Nightly 
 
-Nightly versions are actually Alpha/Pre-release versions that are updated daily with new features and constant bug fixes. But they are also most likely to contain bugs.
+Nightly versions are Alpha/Pre-release versions that are updated daily with new features and constant bug fixes. But they are also most likely to contain bugs.
 
 You can update to Nightly version by going to:
 > Settings -> System -> Release feed -> Nightly.
