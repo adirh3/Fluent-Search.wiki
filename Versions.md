@@ -1,3 +1,25 @@
+## Fluent Search version 0.9.90.9999 stable changelog
+
+- Read more - [https://fluentsearch.net/posts/fluent-search-version-09900](https://fluentsearch.net/posts/fluent-search-version-09900)
+- New feature - Tasks, extend and automate Fluent Search, [read more](https://fluentsearch.net/posts/fluent-search-tasks-nightly-test)
+- New feature - Customizable text highlighting in the Text preview module, almost all common languages are supported
+- New feature - "Keyword mode" in Settings -> Search tags. Make search tags insert as keywords "searchtag search"
+- New feature - "Paste context", using a hotkey (default Ctrl+Shift+G) you can now "paste" the last context of the file
+  managers/browsers. You can also set FS to automatically keep the path of the last focused explorer to paste it in
+  dialog or different window
+- New feature - "Zero latency mode" in Settings -> Search, this will make Fluent Search try to show results without any
+  consideration of current CPU usage
+- Design - Fluent Search design has been improved and is now more minimal
+- Effects and colors have been improved to look better regardless of the selected color scheme (Light/Dark)
+- Machine learning will now apply between each result, resulting in better accuracy
+- Speech -
+  - All windows now have basic support for speech
+  - Speech mode now has support for using sound effects
+  - Speech now enables with Ctrl+Shift+Alt+1, or by giving the -speech mode argument to FS executable
+- IME support has been added
+- Overall performance has been greatly improved
+- Many, many bug fixes
+
 ## Fluent Search version 0.9.89.9990 stable changelog
 
 - Read more - [https://fluentsearch.net/posts/fluent-search-version-09890](https://fluentsearch.net/posts/fluent-search-version-09890)
