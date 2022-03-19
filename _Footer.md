@@ -1,1 +1,0 @@
-#### © Copyright Fluent Search 2021
